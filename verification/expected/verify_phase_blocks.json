@@ -1,0 +1,217 @@
+{
+  "bands": [
+    {
+      "block_totals": [
+        7,
+        4
+      ],
+      "length": 2,
+      "scale": 1,
+      "start": 7
+    },
+    {
+      "block_totals": [
+        2,
+        3,
+        3
+      ],
+      "length": 2,
+      "scale": 1,
+      "start": 2
+    },
+    {
+      "block_totals": [
+        13,
+        8
+      ],
+      "length": 5,
+      "scale": 2,
+      "start": 34
+    },
+    {
+      "block_totals": [
+        4,
+        5,
+        5
+      ],
+      "length": 5,
+      "scale": 2,
+      "start": 10
+    },
+    {
+      "block_totals": [
+        19,
+        12
+      ],
+      "length": 10,
+      "scale": 3,
+      "start": 81
+    },
+    {
+      "block_totals": [
+        6,
+        7,
+        7
+      ],
+      "length": 10,
+      "scale": 3,
+      "start": 24
+    },
+    {
+      "block_totals": [
+        31,
+        20
+      ],
+      "length": 26,
+      "scale": 5,
+      "start": 235
+    },
+    {
+      "block_totals": [
+        10,
+        11,
+        11
+      ],
+      "length": 26,
+      "scale": 5,
+      "start": 70
+    },
+    {
+      "block_totals": [
+        49,
+        32
+      ],
+      "length": 65,
+      "scale": 8,
+      "start": 616
+    },
+    {
+      "block_totals": [
+        16,
+        17,
+        17
+      ],
+      "length": 65,
+      "scale": 8,
+      "start": 184
+    },
+    {
+      "block_totals": [
+        79,
+        52
+      ],
+      "length": 170,
+      "scale": 13,
+      "start": 1651
+    },
+    {
+      "block_totals": [
+        26,
+        27,
+        27
+      ],
+      "length": 170,
+      "scale": 13,
+      "start": 494
+    },
+    {
+      "block_totals": [
+        127,
+        84
+      ],
+      "length": 442,
+      "scale": 21,
+      "start": 4347
+    },
+    {
+      "block_totals": [
+        42,
+        43,
+        43
+      ],
+      "length": 442,
+      "scale": 21,
+      "start": 1302
+    }
+  ],
+  "forbidden_residue_checks": 12996,
+  "readouts": [
+    {
+      "block_totals": [
+        7,
+        4
+      ],
+      "phase_cases": 3,
+      "sine_risk": 1.0
+    },
+    {
+      "block_totals": [
+        2,
+        3,
+        3
+      ],
+      "phase_cases": 3,
+      "sine_risk": 1.0
+    },
+    {
+      "block_totals": [
+        13,
+        8
+      ],
+      "phase_cases": 3,
+      "sine_risk": 0.267949192431
+    },
+    {
+      "block_totals": [
+        4,
+        5,
+        5
+      ],
+      "phase_cases": 3,
+      "sine_risk": 0.267949192431
+    },
+    {
+      "block_totals": [
+        19,
+        12
+      ],
+      "phase_cases": 3,
+      "sine_risk": 0.081014052771
+    },
+    {
+      "block_totals": [
+        6,
+        7,
+        7
+      ],
+      "phase_cases": 3,
+      "sine_risk": 0.081014052771
+    },
+    {
+      "block_totals": [
+        31,
+        20
+      ],
+      "phase_cases": 3,
+      "sine_risk": 0.013523284516
+    },
+    {
+      "block_totals": [
+        10,
+        11,
+        11
+      ],
+      "phase_cases": 3,
+      "sine_risk": 0.013523284516
+    }
+  ],
+  "status": "passed",
+  "two_pair_longest_run_witness": {
+    "block_totals": [
+      4,
+      3
+    ],
+    "run": 5
+  },
+  "two_pair_sectors": 361
+}

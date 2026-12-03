@@ -52,7 +52,7 @@ U_{\theta,\beta}\rho U_{\theta,\beta}^{\dagger}
 =\sum_n |n\rangle\langle n|\rho|n\rangle\langle n|,
 ```
 
-with identity operators on any ancillas understood. This channel is independent of $`\theta`$. Composing it with parameter-independent controls supplies no target information. This fully independent Haar-nuisance model is different from the shared unknown phase used in the threshold theorem; intermediate correlation models require their own analysis.
+with identity operators on any ancillas understood. This channel is independent of $`\theta`$. Composing it with parameter-independent controls supplies no target information. For intermediate coherence times, the [phase-block theorem](phase_blocks.md) treats a known partition of the calls with a constant unknown phase in each block. Fixing each block total preserves coherence among its occupation differences. Three such differences suffice for consistency even when no block contains four calls. Below that count the fixed-total sectors have arithmetically sparse spectra, and adaptive controls cannot recover information at shrinking angular scales.
 
 Heralding does not turn the subthreshold model into a constant-yield accurate sensor. If the conditional success probability of a heralded output remains bounded away from zero in a shrinking window, the acceptance probability must vanish. Retrying those sensing attempts increases the total query count. In contrast, the bounded retries used to prepare sine amplitudes occur before any target call and have a separately counted control cost.
 

@@ -92,6 +92,12 @@ For adaptive protocols, coherent expansion over query histories gives the same i
 
 The word **common** is essential. Independent uniform phases $`\beta_j`$ at each call enforce equality of each history occupation $`n_j=n'_j`$, hence equality of the corresponding Kerr phase. Their averaged channel carries no $`\theta`$ information. Replacing one static nuisance by fresh dephasing at each use therefore changes the estimation task. See [why sharing the linear phase is essential](../science/interpretation.md#why-sharing-the-linear-phase-is-essential).
 
+## When the phase resets between known blocks
+
+The same channel calculation works with one total photon number per block. Integrating the product of uniform nuisance phases leaves cross terms between histories exactly when their full vectors of block totals agree. At a fixed vector, a sum of state outer products is enough for the later discrimination argument even when the associated history vectors overlap. This is an application of Watrous's treatment of mixtures, measurements and state discrimination in [the source map](#source-map).
+
+For a concrete example, compare the occupations $`(3,2,2;2,2)`$ and $`(3,3,1;2,2)`$ for a triple followed by a pair. Both have block totals $`(7,4)`$, so their nuisance phase is the same $`7\beta_1+4\beta_2`$. Their Kerr frequencies are seven and eight. A relative phase survives the reset even though neither block has four calls. The [full encoder](../science/phase_blocks.md#one-triple-and-one-pair) grows this single adjacent pair into a band of quadratic length. Conversely, two pairs can span large frequencies but omit residue classes in every block sector.
+
 ## From loss to frequency adjacency
 
 The shortest angular error $`d(\hat\theta,\theta)`$ lies in $`[0,\pi]`$. The chosen sine loss and its relation to wrapped squared error are

@@ -90,7 +90,7 @@ The educational anchor is John Watrous's *The Theory of Quantum Information*, us
 
 **Connection.** Shared uncertainty leaves degenerate sectors in which useful interference survives. The arithmetic problem is therefore to find many Kerr frequencies inside one surviving sector.
 
-**Canonical sources.** [Why a common linear phase creates sectors](WATROUS_BRIDGE.md#why-a-common-linear-phase-creates-sectors); [adaptive Fourier reduction](../science/query_thresholds.md#adaptive-fourier-reduction); [why sharing the linear phase is essential](../science/interpretation.md#why-sharing-the-linear-phase-is-essential).
+**Canonical sources.** [Why a common linear phase creates sectors](WATROUS_BRIDGE.md#why-a-common-linear-phase-creates-sectors), [the phase-reset example](WATROUS_BRIDGE.md#when-the-phase-resets-between-known-blocks), and [adaptive Fourier reduction](../science/query_thresholds.md#adaptive-fourier-reduction).
 
 ### M08. Sine loss, wrapped RMS, and confidence
 
@@ -360,13 +360,13 @@ The educational anchor is John Watrous's *The Theory of Quantum Information*, us
 
 ### M30. The complete arithmetic and operational synthesis
 
-**Question.** Which conclusions survive each specified change of prior, access, photon promise, and physical control model?
+**Question.** How do phase stability, the prior, and the supplied controls determine the global threshold?
 
-**Target.** The complete account joins the known-phase threshold of three and unknown-common-phase threshold of four with their adaptive Haar floors, fixed-prior strong converses, and pointwise attaining constructions. Its supporting results distinguish exact exposure from a cap, fixed clocks from altered access, fixed priors from improving calibration, and ideal target-query counts from preparation and hardware resources. Standard quantum-information tools and imported number theory support the project-specific arithmetic classification. Analytical proofs establish universal claims; finite verification checks their concrete ingredients.
+**Target.** Recover the known-phase threshold of three and unknown-common-phase threshold of four. For known reset blocks, derive why subtracting the number of block totals from the query count gives the available occupation differences. Explain the two-pair residue obstruction and how a triple and a pair or three pairs supply a consecutive band. Relate these proofs to the fixed prior, fixed-time calls, photon cap, and coherent preparation resources.
 
 **Prerequisites and story role.** [M22](#m22-fixed-priors-heralding-and-confidence-at-the-threshold), [M25](#m25-exact-exposure-parity-and-the-five-use-consequence), [M26](#m26-duration-catalogs-and-changed-query-access), [M27](#m27-partial-calibration-and-the-unresolved-rate-gap), [M28](#m28-residual-cubic-phases-and-robustness), [M29](#m29-the-fixed-time-ising-application). This closes the narrative by connecting all result branches to the same complete-experiment model.
 
 **Connection.** Generator growth determines a local variation scale, arithmetic determines which global frequency combinations exist, shared nuisance structure determines which coherence survives, and the resource and prior specification determines which theorem applies.
 
-**Canonical sources.** [Principal results and their proof homes](../science/model.md#principal-results-and-their-proof-homes); [the resource comparison](../science/interpretation.md#a-resource-comparison); [relationship to general theory](../science/interpretation.md#relationship-to-general-theory); [evidence and the boundary of the account](../science/interpretation.md#evidence-and-the-boundary-of-the-account); [resources, priors, and the complete story](WATROUS_BRIDGE.md#resources-priors-and-the-complete-story).
+**Canonical sources.** [Principal results](../science/model.md#principal-results-and-their-proof-homes), [the phase-block threshold and encoders](../science/phase_blocks.md), and [resources and priors](WATROUS_BRIDGE.md#resources-priors-and-the-complete-story).
 

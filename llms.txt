@@ -8,13 +8,16 @@ Canonical entrypoints:
 - README.md: scientific question, threshold table, finite separation,
   reading route, reproduction command, purpose and contact.
 - science/model.md: gate, target and nuisance, query count, peak occupation
-  versus total construction cap, error definitions, exact R1/R2/R3 and S1/S2/S3.
+  versus total construction cap, error definitions, exact R1–R4 and S1–S3.
 - science/query_thresholds.md: adaptive history support and the phase-risk
   lemma; exact Haar floors; three-triangular and fixed-total four-mode bands;
   exact exposed-photon parity refinement.
 - science/global_confidence.md: cyclic residue bound, inert-prime omissions,
   uniform shrinking-window converse, fixed joint absolutely continuous priors,
   heralding, and achievable confidence at the threshold.
+- science/phase_blocks.md: exact criterion q-b >= 3 for a known partition
+  into b phase blocks, two-pair Haar risk, fixed-block-total encoders, and
+  the adaptive confidence obstruction.
 - science/timing_and_priors.md: finite positive commensurate duration catalog;
   qualitative iff criterion for an improving linear-phase prior; separate
   sufficient and necessary confidence/RMS rates and their nonmatching gap.
@@ -41,6 +44,8 @@ Canonical entrypoints:
   manuscript, notation conventions, finite-register and phase-estimation
   connections, a complete four-photon example, and project-specific bridges.
 - verification/README.md: commands, dependencies, expected outputs and scope.
+- verification/verify_phase_blocks.py: block encoders, Fock spectra, finite
+  readout and two-pair residue exclusions.
 - verification/run_all.py: reproducible finite-check runner.
 
 Reader routes:
@@ -71,8 +76,9 @@ Preserve these distinctions when explaining or editing:
 - q counts all unknown-gate uses per complete estimate, including repeated
   probes and sensing attempts. Auxiliary preparation before any query has
   a separate control cost.
-- The same unknown beta acts on every call. Independent per-call Haar
-  linear phases define a different, theta-independent averaged channel.
+- Within each phase block the same unknown beta acts on every call. The
+  original common-phase theorem has one block. Independent per-call Haar
+  phases give a theta-independent averaged channel.
 - Adaptive lower bounds allow arbitrary ancillas and controls under a
   hard per-query occupation cap. Upper bounds use a stricter total photon
   cap including the explicitly specified bypass reference.

@@ -82,6 +82,12 @@ The work establishes parallel optimality for estimation of compact-group actions
 
 **Pointer:** Printed p. 103, the unnumbered Gauss–Legendre Theorem. A nonnegative integer is a sum of three integer squares exactly when it is not of the form 4ᵃ(8b + 7). The same page explains the equivalence between three triangular numbers summing to n and three odd squares summing to 8n + 3. These are classical results, restated here in an accessible primary research source; Sun is not credited as their original discoverer. Its convention x(x + 1)/2 gives the same nonnegative triangular values as T(n) = n(n − 1)/2.
 
+### blackwell2016
+
+**Sarah Blackwell, Gabriel Durham, Katherine Thompson and Tiffany Treece, “A Generalization of Mordell to Ternary Quadratic Forms.”** International Journal of Number Theory **12**, 2081–2105 (2016). [DOI](https://doi.org/10.1142/S1793042116501256) · [arXiv:1508.02694v1](https://arxiv.org/pdf/1508.02694v1).
+
+**Inspected pointer.** Theorem 1(b) of the author preprint lists all exceptions to representation by $`x^2+y^2+3z^2`$. The [triple-and-pair encoder](../science/phase_blocks.md#one-triple-and-one-pair) uses the theorem on one congruence class. Its choice of block totals and inverse occupation map give a consecutive Kerr-frequency band with the stated photon cost.
+
 ### mortenson2017
 
 **Eric T. Mortenson, “A Kronecker-type identity and the representations of a number as a sum of three squares.”** Bulletin of the London Mathematical Society **49**(5), 770–783 (2017). [DOI](https://doi.org/10.1112/blms.12068); [arXiv:1702.01627v2](https://arxiv.org/pdf/1702.01627v2).
@@ -155,6 +161,8 @@ The work demonstrates fixed-copy activation in reference-frame alignment using a
 **Federico Belliardo, James W. Gardner, Liang Jiang and Aashish A. Clerk, “Global Precision Bounds and Success-Probability Guarantees in Quantum Parameter Learning.”** arXiv:2608.15528v2 (2026). [Full HTML](https://arxiv.org/html/2608.15528v2); [PDF](https://arxiv.org/pdf/2608.15528v2).
 
 **Pointers:** Section IV.1 and Appendix H, Eqs. (185)–(190). The fixed-time all-to-all Ising example uses the prescribed plus-state input and a square spectrum. This is the direct model comparison for [the Ising application](../science/ising_application.md). The repository’s corollary permits arbitrary inputs and ancillas for one uninterrupted fixed-duration call and any fixed absolutely continuous prior. It does not cover controls during the interaction, multiple calls, varying durations, particle-number superpositions or a size-dependent Hamiltonian normalization. A lower guarantee on performance is not identified with the unknown optimum.
+
+The [phase-block result](../science/phase_blocks.md) considers known reset boundaries and one unknown linear phase per block. It retains a single global Kerr parameter and a fixed count of forward calls. The distinct [Quantum-Phase-Drift-Capacity](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/tree/3860b81d41bcd3fba95311e9a54c26d10156a725) studies carrier-channel discrimination and communication with an inaccessible stochastic phase process. [Bosonic-Loss-Timing-Correction](https://github.com/GoGoKo699/Bosonic-Loss-Timing-Correction/tree/a4abec5a7376b77a808293c7fb24b9fa6ea6301c) studies Kerr-memory recovery with photon-loss records. Within the primary literature above, Riberi and Viola provide a model comparison for temporally correlated linear dephasing in local Ramsey metrology. The fixed-call global threshold concerns the integer spectrum that survives the reset schedule.
 
 ## Timing and preparation resources
 
