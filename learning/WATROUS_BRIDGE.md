@@ -32,8 +32,8 @@ The source defines finite-outcome measurements. Its finite-dimensional Naimark t
 | $`\langle u,v\rangle=u^*v`$ | $`\langle u\mid v\rangle`$; the inner product is linear in its second argument. |
 | A unitary $`U`$ and its induced channel | $`\rho\mapsto U\rho U^\dagger`$; a scalar phase of $`U`$ disappears from this channel. |
 | Measurement effect $`\mu(y)`$ | $`E_y\ge0`$, with $`\sum_yE_y=I`$ and $`p(y)=\mathrm{Tr}(E_y\rho)`$. An effect alone does not specify a postmeasurement state. |
-| Trace norm $`\|\rho-\sigma\|_1`$ | Watrous calls this the trace distance on p. 34. When using $`D=\tfrac12\|\rho-\sigma\|_1`$, an event-probability difference is at most $`D`$. |
-| Fidelity, Definition 3.11 p. 139 | $`F(\rho,\sigma)=\|\sqrt\rho\sqrt\sigma\|_1`$ is unsquared; for pure states it is the magnitude of the overlap. |
+| Trace norm $`\Vert \rho-\sigma\Vert _1`$ | Watrous calls this the trace distance on p. 34. When using $`D=\tfrac12\Vert \rho-\sigma\Vert _1`$, an event-probability difference is at most $`D`$. |
+| Fidelity, Definition 3.11 p. 139 | $`F(\rho,\sigma)=\Vert \sqrt\rho\sqrt\sigma\Vert _1`$ is unsquared; for pure states it is the magnitude of the overlap. |
 | Identity on a specified register | $`I_{\mathcal C}`$ for the code, or $`I_{35}`$ for the full four-photon sector; these are different operators. |
 
 The photon cap $`N`$, query count $`q`$, cumulative linear exposure $`s`$, nonlinear frequency $`g`$, and consecutive-band length $`L`$ are distinct. A tensor factor need not be a separate query. A large matrix dimension is not a count of calls, and a cumulative exposure in a sequential history is not automatically an initial photon number.
