@@ -23,7 +23,7 @@ def compare(actual, expected, path="result"):
 
 def main():
     base = Path(__file__).resolve().parent
-    for name in ("verify_arithmetic", "verify_access", "verify_physical", "verify_phase_blocks"):
+    for name in ("verify_arithmetic", "verify_access", "verify_physical", "verify_phase_blocks", "verify_affine_kerr"):
         module = importlib.import_module(name)
         check = getattr(module, "verify", None) or module.run
         actual = json.loads(json.dumps(check()))

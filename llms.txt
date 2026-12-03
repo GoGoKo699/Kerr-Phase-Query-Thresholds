@@ -8,7 +8,7 @@ Canonical entrypoints:
 - README.md: scientific question, threshold table, finite separation,
   reading route, reproduction command, purpose and contact.
 - science/model.md: gate, target and nuisance, query count, peak occupation
-  versus total construction cap, error definitions, exact R1–R4 and S1–S3.
+  versus total construction cap, error definitions, exact R1–R5 and S1–S3.
 - science/query_thresholds.md: adaptive history support and the phase-risk
   lemma; exact Haar floors; three-triangular and fixed-total four-mode bands;
   exact exposed-photon parity refinement.
@@ -18,6 +18,9 @@ Canonical entrypoints:
 - science/phase_blocks.md: exact criterion q-b >= 3 for a known partition
   into b phase blocks, two-pair Haar risk, fixed-block-total encoders, and
   the adaptive confidence obstruction.
+- science/affine_phase_drift.md: five-call threshold for beta+j*omega,
+  binary norm omissions, fixed total and time moment, original 3,148-frequency
+  certificate, explicit band, and charged Fock loading and readout.
 - science/timing_and_priors.md: finite positive commensurate duration catalog;
   qualitative iff criterion for an improving linear-phase prior; separate
   sufficient and necessary confidence/RMS rates and their nonmatching gap.
@@ -46,6 +49,8 @@ Canonical entrypoints:
 - verification/README.md: commands, dependencies, expected outputs and scope.
 - verification/verify_phase_blocks.py: block encoders, Fock spectra, finite
   readout and two-pair residue exclusions.
+- verification/verify_affine_kerr.py: four-call residues, original finite certificate,
+  full-sector spectrum and bounded witness search.
 - verification/run_all.py: reproducible finite-check runner.
 
 Reader routes:

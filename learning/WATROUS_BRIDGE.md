@@ -98,6 +98,12 @@ The same channel calculation works with one total photon number per block. Integ
 
 For a concrete example, compare the occupations $`(3,2,2;2,2)`$ and $`(3,3,1;2,2)`$ for a triple followed by a pair. Both have block totals $`(7,4)`$, so their nuisance phase is the same $`7\beta_1+4\beta_2`$. Their Kerr frequencies are seven and eight. A relative phase survives the reset even though neither block has four calls. The [full encoder](../science/phase_blocks.md#one-triple-and-one-pair) grows this single adjacent pair into a band of quadratic length. Conversely, two pairs can span large frequencies but omit residue classes in every block sector.
 
+## When the linear phase is affine in the slot
+
+If the phase in slot $`j`$ is $`\beta+j\omega`$, its contribution is $`e^{-i(\beta S+\omega P)}`$. Averaging the two angles preserves a coherence exactly when both $`S=\sum_j n_j`$ and $`P=\sum_j jn_j`$ agree. This is the same basis-dephasing principle in Watrous §2.2.3 with two simultaneous labels.
+
+For example, five modes in $`|1,1,2,1,1\rangle`$ and $`|1,2,0,2,1\rangle`$ both have $`(S,P)=(6,18)`$, with Kerr frequencies 1 and 2. Their relative phase gives access to $`\theta`$. [The affine-drift theorem](../science/affine_phase_drift.md) grows this adjacent pair into a band of quadratic length and derives the four-call obstruction from a binary quadratic form.
+
 ## From loss to frequency adjacency
 
 The shortest angular error $`d(\hat\theta,\theta)`$ lies in $`[0,\pi]`$. The chosen sine loss and its relation to wrapped squared error are

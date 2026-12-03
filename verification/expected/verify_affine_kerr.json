@@ -1,0 +1,63 @@
+{
+  "four_slot_inert_primes_checked": [
+    11,
+    13,
+    17,
+    19,
+    31,
+    37
+  ],
+  "sublattice_tested_k": [
+    0,
+    4096
+  ],
+  "sublattice_missing_k": [
+    3,
+    4,
+    12,
+    15,
+    31,
+    35,
+    75,
+    99,
+    108,
+    119,
+    156,
+    316,
+    948
+  ],
+  "sublattice_band": [
+    21515,
+    24662
+  ],
+  "sublattice_band_length": 3148,
+  "sublattice_endpoint_witnesses": [
+    [
+      74,
+      95,
+      108,
+      115,
+      64
+    ],
+    [
+      59,
+      103,
+      108,
+      151,
+      35
+    ]
+  ],
+  "sublattice_band_sine_risk": 9.953008800938134e-07,
+  "explicit_full_lattice_band": [
+    20566,
+    25764
+  ],
+  "explicit_full_lattice_band_length": 5199,
+  "full_sector_occupation_count": 2677443,
+  "full_sector_frequency_count": 50369,
+  "full_sector_initial_run": [
+    20566,
+    44345
+  ],
+  "full_sector_initial_run_length": 23780
+}

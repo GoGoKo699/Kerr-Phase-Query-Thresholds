@@ -2,6 +2,8 @@
 
 **How many forward uses of a Kerr gate are needed for an increasingly accurate global phase estimate?** With a known linear phase the threshold is **three calls**. An unknown phase that lasts for at least four calls raises it to **four**. If the linear phase resets after each known block of three or two calls, the thresholds are **five** and **six**.
 
+If the unknown linear phase drifts as $`\beta+j\omega`$ in consecutive slots, **five calls** are necessary and sufficient. The [affine-drift theorem](science/affine_phase_drift.md) uses an equal-total, equal-time-moment Fock code, inspired by the two constraints in [Quantum Detuning Coding](https://github.com/GoGoKo699/Quantum-Detuning-Coding). The construction charges every photon in the input, uses five forward calls and achieves the same pointwise risk scaling with calibrated number-preserving controls.
+
 The gate on a photon-number mode is
 
 ```math
@@ -9,13 +11,14 @@ U_{\theta,\beta}
 =\exp\!\left[-i\theta\frac{\hat n(\hat n-1)}2-i\beta\hat n\right].
 ```
 
-The target is the nonlinear phase $`\theta`$. The nuisance phase $`\beta`$ is either known or constant within each block of a known partition of the query slots. A query is one complete forward gate use. The count includes every call used to produce the estimate, including repetitions and preliminary sensing.
+The target is the nonlinear phase $`\theta`$. Depending on the model, the nuisance phase is known, constant within each block of a known partition, or affine in the slot index. A query is one complete forward gate use. The count includes every call used to produce the estimate, including repetitions and preliminary sensing.
 
 | Linear phase | Below the threshold | At the threshold |
 |---|---|---|
 | Known | With at most two uses, the success probability in every shrinking error window tends to zero. | Three uses attain $`O(N^{-4})`$ sine risk and $`O(N^{-2})`$ wrapped RMS error. |
 | Common and unknown | With at most three uses, the success probability in every shrinking error window tends to zero. | Four uses attain the same risk and RMS scaling. |
 | Unknown, with known phase blocks | If the number of calls minus the number of blocks is less than three, the same obstruction holds. | Three occupation differences distributed across the blocks suffice for the same scaling. |
+| Unknown affine drift | With at most four uses, the success probability in every shrinking error window tends to zero. | Five calls give the same pointwise rates using a band of quadratic length at fixed total and time moment. |
 
 The [phase-reset theorem](science/phase_blocks.md) fixes the photons in each block while varying their distribution among the calls. A triple and a pair, or three pairs, each supply a consecutive band of Kerr frequencies of quadratic length in the photon budget. The two-pair subthreshold experiment has the exact uniform-prior sine-risk floor $`2-\sqrt3`$.
 
@@ -32,6 +35,7 @@ Start with [the physical model, resource conditions and exact claims](science/mo
 | Exact one-, two- and three-use risk floors; attained threshold; exposed-photon parity | [Query thresholds](science/query_thresholds.md) |
 | Cyclic discrimination, prime residue omissions and all shrinking error windows | [Global confidence](science/global_confidence.md) |
 | Known phase resets, exact partition threshold and fixed-block-total encoders | [Phase blocks](science/phase_blocks.md) |
+| Affine slot drift, the 3,148-frequency witness and the effective five-call construction | [Affine phase drift](science/affine_phase_drift.md) |
 | Fixed positive clock catalogs and improving linear-phase priors | [Timing and priors](science/timing_and_priors.md) |
 | QRAM-free arithmetic preparation and its separate Fock-loading interface | [Coherent preparation](science/coherent_preparation.md) |
 | Explicit four-photon state, selected pair controls and finite Fourier readout | [Four-photon protocol](science/four_photon_protocol.md) |
@@ -85,7 +89,7 @@ With the [documented dependencies](verification/README.md), run from the reposit
 python3 verification/run_all.py
 ```
 
-The suite compares exact arithmetic and numerical results with committed expected outputs. It checks finite spectra, the reset-block encoders, residue omissions, Fourier probabilities and the full 35-state four-photon control sector. The general adaptive converses and asymptotic statements follow from the proofs and cited theorems.
+The suite compares exact arithmetic and numerical results with committed expected outputs. It checks finite spectra, the reset-block and affine-drift encoders, residue omissions, Fourier probabilities and the full 35-state four-photon control sector. The general adaptive converses and asymptotic statements follow from the proofs and cited theorems.
 
 ## Consequential scope
 

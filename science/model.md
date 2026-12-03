@@ -25,6 +25,8 @@ Both $`\theta`$ and $`\beta`$ are phases modulo $`2\pi`$. The same pair acts in 
 
 In the **known-linear-phase model**, $`\beta`$ is supplied and its phase can be compensated by a known control. In the **unknown-common-phase model**, $`\beta`$ is not supplied. Exact Bayesian risk statements use independent uniform phases. The confidence converse will allow every fixed joint absolutely continuous prior, including correlated densities and narrow fixed intervals.
 
+In the **unknown-affine-phase model**, the linear phase in consecutive slot $`j`$ is $`\beta+j\omega`$. Its nuisance labels are the total $`S=\sum_j n_j`$ and time moment $`P=\sum_j j n_j`$. Fixing both makes the two unknown phases a shared scalar on the probe. See the [affine-drift theorem](affine_phase_drift.md).
+
 The original resource is an opaque fixed-duration gate. Calling a shorter evolution, the inverse gate, or a controlled power of the gate is an additional access assumption. A fractional power also requires a choice of real Hamiltonian coefficients beyond their values modulo $`2\pi`$. Those distinctions are quantified in [timing and priors](timing_and_priors.md) and [access variants](access_variants.md).
 
 ## Query and photon resources
@@ -123,6 +125,10 @@ A fixed multiple of $`N^{-2}`$ provides a fixed confidence guarantee; the stated
 ### R4. Known phase blocks
 
 If there are $`q`$ predetermined calls partitioned into $`b`$ known nonempty blocks, with one unknown linear phase per block, consistency is possible exactly when $`q-b\ge3`$. The [phase-block theorem](phase_blocks.md) gives both the pointwise $`O(N^{-4})`$ sine-risk construction and the all-adaptive shrinking-window converse. The original common-nuisance case is $`b=1`$.
+
+### R5. Unknown affine slot drift
+
+With linear phase $`\beta+j\omega`$, every fixed absolutely continuous joint prior has vanishing shrinking-window success with at most four calls. Five calls attain pointwise $`O(N^{-4})`$ sine risk under the total cap. The [affine-drift theorem](affine_phase_drift.md) gives the fixed-sector arithmetic, 3,148-frequency certificate and number-preserving source, loading and readout construction.
 
 ### S1. Timing and prior calibration
 

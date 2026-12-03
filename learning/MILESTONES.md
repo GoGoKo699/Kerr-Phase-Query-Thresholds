@@ -88,9 +88,9 @@ The educational anchor is John Watrous's *The Theory of Quantum Information*, us
 
 **Prerequisites and story role.** [M02](#m02-fock-occupations-and-nonlinear-generators), [M03](#m03-composite-systems-and-photon-accounting), [M04](#m04-channels-ancillas-and-adaptive-controls), [M06](#m06-periodic-parameters-and-global-identifiability). This explains the nuisance-sector restriction that raises the query threshold.
 
-**Connection.** Shared uncertainty leaves degenerate sectors in which useful interference survives. The arithmetic problem is therefore to find many Kerr frequencies inside one surviving sector.
+**Connection.** Shared uncertainty leaves degenerate sectors in which useful interference survives. For affine slot drift, test the two five-mode tuples in the bridge and identify their shared total and time moment and their adjacent Kerr frequencies.
 
-**Canonical sources.** [Why a common linear phase creates sectors](WATROUS_BRIDGE.md#why-a-common-linear-phase-creates-sectors), [the phase-reset example](WATROUS_BRIDGE.md#when-the-phase-resets-between-known-blocks), and [adaptive Fourier reduction](../science/query_thresholds.md#adaptive-fourier-reduction).
+**Canonical sources.** [Why a common linear phase creates sectors](WATROUS_BRIDGE.md#why-a-common-linear-phase-creates-sectors), [the phase-reset example](WATROUS_BRIDGE.md#when-the-phase-resets-between-known-blocks), [the affine-drift example](WATROUS_BRIDGE.md#when-the-linear-phase-is-affine-in-the-slot), and [adaptive Fourier reduction](../science/query_thresholds.md#adaptive-fourier-reduction).
 
 ### M08. Sine loss, wrapped RMS, and confidence
 
@@ -362,11 +362,11 @@ The educational anchor is John Watrous's *The Theory of Quantum Information*, us
 
 **Question.** How do phase stability, the prior, and the supplied controls determine the global threshold?
 
-**Target.** Recover the known-phase threshold of three and unknown-common-phase threshold of four. For known reset blocks, derive why subtracting the number of block totals from the query count gives the available occupation differences. Explain the two-pair residue obstruction and how a triple and a pair or three pairs supply a consecutive band. Relate these proofs to the fixed prior, fixed-time calls, photon cap, and coherent preparation resources.
+**Target.** Recover the known-phase threshold of three and unknown-common-phase threshold of four. For known reset blocks, derive why subtracting the number of block totals from the query count gives the available occupation differences. Explain the two-pair residue obstruction and how a triple and a pair or three pairs supply a consecutive band. For affine slot drift, use the fixed total and time moment to compare four-call binary norm omissions with five-call ternary representation. Relate these proofs to the fixed prior, fixed-time calls, photon cap, and coherent preparation resources.
 
 **Prerequisites and story role.** [M22](#m22-fixed-priors-heralding-and-confidence-at-the-threshold), [M25](#m25-exact-exposure-parity-and-the-five-use-consequence), [M26](#m26-duration-catalogs-and-changed-query-access), [M27](#m27-partial-calibration-and-the-unresolved-rate-gap), [M28](#m28-residual-cubic-phases-and-robustness), [M29](#m29-the-fixed-time-ising-application). This closes the narrative by connecting all result branches to the same complete-experiment model.
 
 **Connection.** Generator growth determines a local variation scale, arithmetic determines which global frequency combinations exist, shared nuisance structure determines which coherence survives, and the resource and prior specification determines which theorem applies.
 
-**Canonical sources.** [Principal results](../science/model.md#principal-results-and-their-proof-homes), [the phase-block threshold and encoders](../science/phase_blocks.md), and [resources and priors](WATROUS_BRIDGE.md#resources-priors-and-the-complete-story).
+**Canonical sources.** [Principal results](../science/model.md#principal-results-and-their-proof-homes), [the phase-block threshold and encoders](../science/phase_blocks.md), [the affine-drift threshold](../science/affine_phase_drift.md), and [resources and priors](WATROUS_BRIDGE.md#resources-priors-and-the-complete-story).
 
