@@ -1,0 +1,51 @@
+name: Affine Kerr hosted verification
+on:
+  push:
+    branches: [merlin-hosted-affine-kerr-20261203]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - repository: GoGoKo699/Kerr-Phase-Query-Thresholds
+            revision: 263f0ef87101a9cbf4c72e21ef373176136fecd9
+          - repository: GoGoKo699/Quantum-Detuning-Coding
+            revision: 9b5c3cd9919fb034b40b11d436763da22939c562
+    steps:
+      - name: Check out the exact scientific revision
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: ${{ matrix.repository }}
+          ref: ${{ matrix.revision }}
+          persist-credentials: false
+      - name: Check out the pinned public collector
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: GoGoKo699/Quantum-Memory-Calibration
+          ref: 213dcbf5013bf7ea63f796e6288ef24963281b23
+          path: hosted-collector
+          persist-credentials: false
+      - name: Install the browser and reference renderer
+        run: |
+          npm install --prefix "$RUNNER_TEMP/math-runtime" playwright@1.56.1 mathjax-full@3.2.1
+          node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Capture and compare the hosted mathematics
+        env:
+          SOURCE_REPOSITORY: ${{ matrix.repository }}
+          SOURCE_REVISION: ${{ matrix.revision }}
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
+          node hosted-collector/verification/hosted_math/capture_hosted_math.cjs --root "$GITHUB_WORKSPACE" --repository "$SOURCE_REPOSITORY" --revision "$SOURCE_REVISION" --output "$RUNNER_TEMP/hosted-math"
+      - name: Retain captures and comparisons
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hosted-math-${{ matrix.revision }}
+          path: ${{ runner.temp }}/hosted-math
+          if-no-files-found: error
+          retention-days: 14
