@@ -120,6 +120,10 @@ P^\Pi(\delta_N)\to1.
 
 A fixed multiple of $`N^{-2}`$ provides a fixed confidence guarantee; the stated risk bound does not imply confidence tending to one at that fixed multiple. The matching risk lower bound in R1 is a uniform-prior statement. R3's upper bound holds for every prior because it is pointwise.
 
+### R4. Known phase blocks
+
+If there are $`q`$ predetermined calls partitioned into $`b`$ known nonempty blocks, with one unknown linear phase per block, consistency is possible exactly when $`q-b\ge3`$. The [phase-block theorem](phase_blocks.md) gives both the pointwise $`O(N^{-4})`$ sine-risk construction and the all-adaptive shrinking-window converse. The original common-nuisance case is $`b=1`$.
+
 ### S1. Timing and prior calibration
 
 The subthreshold confidence obstruction persists for any fixed finite catalog of positive commensurate durations, including coherent or adaptive choices among them. The catalog and its time unit remain independent of $`N`$. The exact four-use sufficiency claim refers to the original primitive identical gate.
@@ -145,6 +149,6 @@ The same cyclic-residue method gives an all-input strong converse for learning a
 
 ## Connected reading route
 
-Read [query thresholds](query_thresholds.md) for the spectral mechanism, then [global confidence](global_confidence.md) for the stronger statistical consequence. [Timing and priors](timing_and_priors.md) isolates which timing and calibration changes matter. The construction, finite witness and perturbation pages explain what the upper bound requires operationally. [Interpretation](interpretation.md) joins the conclusions, and [verification](../verification/README.md) identifies the finite checks that support the analytical account.
+Read [query thresholds](query_thresholds.md) for the spectral mechanism, then [global confidence](global_confidence.md) for the stronger statistical consequence. [Phase blocks](phase_blocks.md) treats resets at known boundaries. [Timing and priors](timing_and_priors.md) treats duration choices and improving prior calibration. The construction, finite witness and perturbation pages explain what the upper bound requires operationally. [Interpretation](interpretation.md) joins the conclusions, and [verification](../verification/README.md) identifies the finite checks that support the analytical account.
 
 Parameter-independent channels between or after uses can be incorporated in the converse. Loss during the unknown evolution, independently fluctuating linear phases on different calls, and a higher nonlinearity proportional to $`\theta`$ change the model. The corresponding scope is developed where it affects a result, rather than being absorbed into an unqualified experimental claim.

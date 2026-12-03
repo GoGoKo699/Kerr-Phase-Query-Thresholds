@@ -32,8 +32,8 @@ The source defines finite-outcome measurements. Its finite-dimensional Naimark t
 | $`\langle u,v\rangle=u^*v`$ | $`\langle u\mid v\rangle`$; the inner product is linear in its second argument. |
 | A unitary $`U`$ and its induced channel | $`\rho\mapsto U\rho U^\dagger`$; a scalar phase of $`U`$ disappears from this channel. |
 | Measurement effect $`\mu(y)`$ | $`E_y\ge0`$, with $`\sum_yE_y=I`$ and $`p(y)=\mathrm{Tr}(E_y\rho)`$. An effect alone does not specify a postmeasurement state. |
-| Trace norm $`\|\rho-\sigma\|_1`$ | Watrous calls this the trace distance on p. 34. When using $`D=\tfrac12\|\rho-\sigma\|_1`$, an event-probability difference is at most $`D`$. |
-| Fidelity, Definition 3.11 p. 139 | $`F(\rho,\sigma)=\|\sqrt\rho\sqrt\sigma\|_1`$ is unsquared; for pure states it is the magnitude of the overlap. |
+| Trace norm $`\Vert \rho-\sigma\Vert _1`$ | Watrous calls this the trace distance on p. 34. When using $`D=\tfrac12\Vert \rho-\sigma\Vert _1`$, an event-probability difference is at most $`D`$. |
+| Fidelity, Definition 3.11 p. 139 | $`F(\rho,\sigma)=\Vert \sqrt\rho\sqrt\sigma\Vert _1`$ is unsquared; for pure states it is the magnitude of the overlap. |
 | Identity on a specified register | $`I_{\mathcal C}`$ for the code, or $`I_{35}`$ for the full four-photon sector; these are different operators. |
 
 The photon cap $`N`$, query count $`q`$, cumulative linear exposure $`s`$, nonlinear frequency $`g`$, and consecutive-band length $`L`$ are distinct. A tensor factor need not be a separate query. A large matrix dimension is not a count of calls, and a cumulative exposure in a sequential history is not automatically an initial photon number.
@@ -91,6 +91,12 @@ Coherences **within** a fixed-$`s`$ sector survive. On that sector the nuisance 
 For adaptive protocols, coherent expansion over query histories gives the same integer labels $`(g,s)`$. The coefficient vectors need not be orthogonal, and the weight of an averaged sector may depend on $`\theta`$. The canonical converse retains those possibilities. It does not replace an adaptive protocol by an unjustified orthogonal parallel code.
 
 The word **common** is essential. Independent uniform phases $`\beta_j`$ at each call enforce equality of each history occupation $`n_j=n'_j`$, hence equality of the corresponding Kerr phase. Their averaged channel carries no $`\theta`$ information. Replacing one static nuisance by fresh dephasing at each use therefore changes the estimation task. See [why sharing the linear phase is essential](../science/interpretation.md#why-sharing-the-linear-phase-is-essential).
+
+## When the phase resets between known blocks
+
+The same channel calculation works with one total photon number per block. Integrating the product of uniform nuisance phases leaves cross terms between histories exactly when their full vectors of block totals agree. At a fixed vector, a sum of state outer products is enough for the later discrimination argument even when the associated history vectors overlap. This is an application of Watrous's treatment of mixtures, measurements and state discrimination in [the source map](#source-map).
+
+For a concrete example, compare the occupations $`(3,2,2;2,2)`$ and $`(3,3,1;2,2)`$ for a triple followed by a pair. Both have block totals $`(7,4)`$, so their nuisance phase is the same $`7\beta_1+4\beta_2`$. Their Kerr frequencies are seven and eight. A relative phase survives the reset even though neither block has four calls. The [full encoder](../science/phase_blocks.md#one-triple-and-one-pair) grows this single adjacent pair into a band of quadratic length. Conversely, two pairs can span large frequencies but omit residue classes in every block sector.
 
 ## From loss to frequency adjacency
 

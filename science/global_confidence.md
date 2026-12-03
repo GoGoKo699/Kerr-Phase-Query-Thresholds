@@ -2,6 +2,8 @@
 
 Below the Kerr query threshold, the problem is stronger than a nonzero average error floor. With at most three identical forward uses and an unknown common linear phase, the probability of estimating the Kerr phase inside any shrinking angular window tends to zero, uniformly over all finite photon caps and all allowed adaptive protocols. With a known linear phase, the same statement holds for at most two uses.
 
+The [phase-block extension](phase_blocks.md) derives the corresponding obstruction when a known partition supplies several unknown shared phases.
+
 The result initially follows for uniform phases and then extends to every fixed absolutely continuous prior. Thus a narrow but fixed calibration range does not remove the subthreshold obstruction. A prior that becomes narrower as the photon budget grows is a separate statistical model, analyzed in [timing and priors](timing_and_priors.md).
 
 The [canonical model](model.md) specifies the gate, query count, photon caps, and loss. This page uses the [adaptive Fourier expansion](query_thresholds.md#adaptive-fourier-reduction)
