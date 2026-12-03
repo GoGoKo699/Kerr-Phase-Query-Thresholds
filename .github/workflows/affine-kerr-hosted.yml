@@ -13,9 +13,7 @@ jobs:
       matrix:
         include:
           - repository: GoGoKo699/Kerr-Phase-Query-Thresholds
-            revision: 263f0ef87101a9cbf4c72e21ef373176136fecd9
-          - repository: GoGoKo699/Quantum-Detuning-Coding
-            revision: 9b5c3cd9919fb034b40b11d436763da22939c562
+            revision: 2880e5808395eaa68b4c5fd8f7f7de01d0d4832e
     steps:
       - name: Check out the exact scientific revision
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
